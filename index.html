@@ -30,6 +30,12 @@
   </header>
 
   <main id="main">
+    <section class="opening" aria-label="Research perspective">
+      <p class="eyebrow">CURIOSITY. EVIDENCE. HUMAN POSSIBILITY.</p>
+      <p class="opening-quote">Behind every policy,<br>there is a <em>human story.</em></p>
+      <div class="opening-bottom"><p>I study the evidence that connects them.</p><a href="#home">Meet the researcher <span aria-hidden="true">↓</span></a></div>
+      <span class="opening-mark" aria-hidden="true">“</span>
+    </section>
     <section class="hero" id="home">
       <div class="intro">
         <p class="eyebrow">
@@ -75,6 +81,7 @@
     </section>
 
     <section id="research">
+      <div class="research-intro"><p class="eyebrow">THE QUESTIONS THAT DRIVE MY WORK</p><h2>How do policies and technology<br>shape people’s opportunities?</h2><p>Explore my work on education, digital development, and the wider economic forces that shape everyday life.</p></div>
       <div class="sectionhead">
         <div>
           <p class="eyebrow">RESEARCH</p>
@@ -83,7 +90,14 @@
         <p>Education, policy, and economic development.</p>
       </div>
 
-      <article class="paper">
+      <div class="filters" role="group" aria-label="Filter working papers">
+        <button type="button" aria-pressed="true" data-filter="all">All papers <span>05</span></button>
+        <button type="button" aria-pressed="false" data-filter="education">Education &amp; climate</button>
+        <button type="button" aria-pressed="false" data-filter="digital">Digital development</button>
+        <button type="button" aria-pressed="false" data-filter="macro">Trade &amp; inflation</button>
+      </div>
+      <p class="filter-status sr-only" role="status"></p>
+      <article class="paper" data-topic="education">
         <span class="number">01</span>
         <div>
           <h3>
@@ -99,7 +113,7 @@
         >Read on SSRN ↗</a>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="macro">
         <span class="number">02</span>
         <div>
           <h3>U.S. Trade Policy and Partner Industrial Production</h3>
@@ -116,7 +130,7 @@
         >Read on SSRN ↗</a>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="macro">
         <span class="number">03</span>
         <div>
           <h3>Global Shocks and Domestic Inflation</h3>
@@ -134,7 +148,7 @@
         >Read on SSRN ↗</a>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="digital">
         <span class="number">04</span>
         <div>
           <h3>Mobile broadband internet and migration: Evidence from Nigeria</h3>
@@ -142,7 +156,7 @@
         </div>
       </article>
 
-      <article class="paper">
+      <article class="paper" data-topic="education">
         <span class="number">05</span>
         <div>
           <h3>Sweating Through School: Humid Heat and Learning in Nigeria</h3>
@@ -155,8 +169,8 @@
         >Read paper ↗</a>
       </article>
 
-      <div class="progress">
-        <h2>Work in progress</h2>
+      <details class="progress" open>
+        <summary>Work in progress <span>04 projects · click to explore</span></summary>
         <ul>
           <li>
             <h3>
@@ -192,7 +206,7 @@
             </p>
           </li>
         </ul>
-      </div>
+      </details>
     </section>
 
     <section class="twocol" id="education">
@@ -317,5 +331,6 @@
     <p>© 2026 Glory David Adebayo</p>
     <a href="#home">Back to top ↑</a>
   </footer>
+  <script src="script.js" defer></script>
 </body>
 </html>
