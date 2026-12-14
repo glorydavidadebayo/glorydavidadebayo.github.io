@@ -9,3 +9,6 @@
 @media(max-width:580px){.research-notes{margin-bottom:28px;padding-top:18px}.notes-top{align-items:flex-start;gap:10px}.notes-controls{gap:6px}.notes-controls button{font-size:.75rem;padding:4px 7px}#note-content{min-height:190px}.hero .intro{grid-row:3}.hero figure{grid-row:2;width:180px;margin-bottom:30px}.supporting{margin:18px 0 0;padding:26px 18px}.contact.supporting{padding:26px 18px}.portrait-links{flex-wrap:nowrap}.about-heading{margin-top:22px}.note-source{display:block}.note-source a{display:block;margin-top:8px}}
 @media(prefers-reduced-motion:reduce){#note-content{animation:none}}
 @media print{.research-notes,.notes-controls{display:none}.supporting{background:white;border:0;margin:0;padding:25px 0}.abstract:not([open]) .abstract-text{display:block}}
+
+/* About Me paragraphs */
+.intro .bio{text-align:justify;text-align-last:left;hyphens:none}
