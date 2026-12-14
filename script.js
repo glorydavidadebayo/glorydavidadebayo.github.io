@@ -1,10 +1,37 @@
 (() => {
   'use strict';
   const findings = [
-    {text:'In Indonesia, a large school-building programme increased schooling and later wages among exposed cohorts.',citation:'Esther Duflo · American Economic Review · 2001',topic:'Education & development',url:'https://www.aeaweb.org/articles?id=10.1257/aer.91.4.795'},
-    {text:'In India, reserving village council leadership positions for women changed public investment toward infrastructure relevant to women’s needs.',citation:'Raghabendra Chattopadhyay & Esther Duflo · Econometrica · 2004',topic:'Gender & institutions',url:'https://www.povertyactionlab.org/sites/default/files/research-paper/65_Duflo_Women_as_Policy_Makers.pdf'},
-    {text:'In Indonesian village road projects, raising the audit probability from 4% to 100% reduced missing expenditures by about 8 percentage points.',citation:'Benjamin A. Olken · Journal of Political Economy · 2007',topic:'Institutions & development',url:'https://www.nber.org/system/files/working_papers/w11753/w11753.pdf'}
-  ];
+  {
+    "text": "In Niger, a secondary education scholarship intervention halved girls’ dropout and marriage rates after three years in a randomized trial.",
+    "citation": "Giacobino, Huillery, Michel & Sage · AEJ: Applied Economics · 2024",
+    "topic": "Girls’ education & marriage",
+    "url": "https://www.aeaweb.org/articles?id=10.1257/app.20220443"
+  },
+  {
+    "text": "In rural Zimbabwe, facilitated discussions about girls’ education increased enrollment and mathematics performance the following year, but did not improve literacy.",
+    "citation": "Cotton, Nordstrom, Nanowski & Richert · World Bank Economic Review · 2025",
+    "topic": "Education & social norms",
+    "url": "https://academic.oup.com/wber/article/39/1/211/7674036"
+  },
+  {
+    "text": "In Peru, the rollout of women’s justice centers reduced gender based violence by about 10% and improved children’s school attendance and test scores near the centers.",
+    "citation": "Sviatschi & Trako · Journal of Development Economics · 2024",
+    "topic": "Gender based violence & institutions",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0304387824000117"
+  },
+  {
+    "text": "In northern Uganda, combining community monitoring training with project performance information increased household livestock holdings. Neither component alone produced that household gain.",
+    "citation": "Fiala & Premand · Journal of Development Economics · 2026",
+    "topic": "Institutions & development",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0304387825000884"
+  },
+  {
+    "text": "In eastern Congo, a workfare trial improved labor market and savings outcomes 18 months later, with gains mainly driven by women, but found no change across 12 other economic and sociopolitical outcome families.",
+    "citation": "Brandily, Mvukiyehe, Smets, van der Windt & Verpoorten · World Bank Economic Review · 2025",
+    "topic": "Women’s employment & development",
+    "url": "https://academic.oup.com/wber/article-abstract/39/3/711/7835003"
+  }
+];
   const box = document.querySelector('.research-notes');
   if (!box) return;
   const content = document.getElementById('note-content');
