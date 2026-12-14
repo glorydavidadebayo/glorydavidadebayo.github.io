@@ -2,10 +2,10 @@
   'use strict';
   const findings = [
   {
-    "text": "In Niger, a secondary education scholarship intervention halved girls’ dropout and marriage rates after three years in a randomized trial.",
-    "citation": "Giacobino, Huillery, Michel & Sage · AEJ: Applied Economics · 2024",
-    "topic": "Girls’ education & marriage",
-    "url": "https://www.aeaweb.org/articles?id=10.1257/app.20220443"
+    "text": "In northern Nigeria, the gender gap in grade-for-age narrowed by roughly a quarter of a grade in the four states with the longest exposure to the Girls’ Education Project Phase 3. States with shorter exposure showed no comparable pattern.",
+    "citation": "Adebayo & Oladipupo · Social Sciences & Humanities Open · 2026",
+    "topic": "Girls’ education & programme duration",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2590291126013653?via%3Dihub"
   },
   {
     "text": "In rural Zimbabwe, facilitated discussions about girls’ education increased enrollment and mathematics performance the following year, but did not improve literacy.",
