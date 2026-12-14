@@ -18,3 +18,6 @@
 
 /* Justified publication and working paper abstracts */
 .abstract-text p{text-align:justify;text-align-last:left;hyphens:none}
+
+/* Click a paper title to reveal its abstract and figure. */
+.paper{display:block}.paper-details>summary{cursor:pointer;list-style:disclosure-closed;font:400 1.25rem/1.4 Georgia,serif;padding:3px 0}.paper-details[open]>summary{list-style:disclosure-open}.paper-details>summary h3{display:inline;margin:0;max-width:none;font:inherit}.paper-details>summary::marker{font-size:.85em}.paper-details>summary:hover h3{text-decoration:underline;text-underline-offset:4px}.paper-content{display:grid;grid-template-columns:minmax(0,1fr) 130px;column-gap:32px;margin-top:18px}.abstract-label{font-size:.875rem;font-weight:600;margin:0}.paper-content .abstract{margin-top:18px}@media(max-width:580px){.paper-content{grid-template-columns:1fr;gap:0}.paper-details>summary{font-size:1.1875rem}.paper-content .paper-actions{margin-bottom:4px}}@media print{.paper-details .paper-content{display:grid}}
