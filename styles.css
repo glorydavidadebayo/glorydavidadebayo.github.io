@@ -12,3 +12,6 @@
 
 /* About Me paragraphs */
 .intro .bio{text-align:justify;text-align-last:left;hyphens:none}
+
+/* Manuscripts and original research figures */
+.paper-actions{display:flex;flex-direction:column;align-items:flex-end;gap:10px}.paper-actions .paperlink{margin-top:0}.paper-figure{grid-column:1/-1;margin:18px 0 4px;padding:16px;border:1px solid var(--line);background:#fff}.paper-figure img{width:100%;height:auto;aspect-ratio:auto;object-fit:contain;filter:none}.paper-figure a{display:block}.paper-figure figcaption{margin-top:10px;font-size:.8125rem}.abstract-text{max-width:none}.abstract-text p{margin:12px 0 4px}.paper-figure a:focus-visible{outline-offset:4px}@media(max-width:580px){.paper-actions{align-items:flex-start;flex-direction:row;gap:24px;margin-top:14px}.paper-figure{padding:6px}.paper-figure figcaption{padding:4px}}
