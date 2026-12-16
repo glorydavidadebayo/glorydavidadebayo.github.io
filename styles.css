@@ -207,7 +207,7 @@ footer.site{background:var(--ink);color:rgba(255,255,255,.65);border-top:1px sol
   .portrait figcaption{display:contents}
   .contact-label{display:none}
   .portrait-email{grid-column:2;grid-row:1;font-size:.95rem;align-self:center}
-  .portrait-links{grid-column:1/-1;grid-row:2;margin-top:14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .portrait-links{grid-column:1/-1;grid-row:2;margin-top:14px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
   .portrait-links .button{justify-content:center;min-height:42px;padding:0 8px}
   .kicker{font-size:.88rem;margin-bottom:10px}
   h1{font-size:2.45rem}
