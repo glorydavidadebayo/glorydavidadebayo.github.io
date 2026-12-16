@@ -4,279 +4,317 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Glory David Adebayo | Development Economist</title>
-  <meta name="description" content="Glory David Adebayo, PhD candidate in Economics at Florida International University. Research in development economics, education, political economy, and digital development.">
-  <meta name="theme-color" content="#000000">
+  <meta name="claude:search" content="Academic personal website of an economics PhD candidate. Visitors read the bio, browse publications and working papers with expandable abstracts and figures, and find teaching, education, service and contact details. Clean white layout with a serif display face, a blue research-findings band and a dark contact footer.">
+  <meta name="description" content="Glory David Adebayo, PhD candidate in Economics at Florida International University. Research on gender, institutions, and education in developing economies.">
+  <meta name="theme-color" content="#14110f">
+  <meta property="og:title" content="Glory David Adebayo | Development Economist">
+  <meta property="og:description" content="PhD candidate in Economics at Florida International University. Research on gender, institutions, and education in developing economies.">
+  <meta property="og:image" content="portrait.jpeg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Spectral:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
   <a class="skip" href="#main">Skip to content</a>
 
-  <header>
+  <header class="site">
     <nav aria-label="Main navigation">
       <a class="brand" href="#home">
         Glory David Adebayo
-        <span>ECONOMICS · FIU</span>
+        <span>PhD Candidate in Economics · FIU</span>
       </a>
-
       <div class="navlinks">
         <a href="#about">About</a>
         <a href="#research">Research</a>
         <a href="#teaching">Teaching</a>
+        <a href="#contact">Contact</a>
         <a class="navcv" href="cv.pdf">CV</a>
       </div>
     </nav>
   </header>
 
   <main id="main">
-<section class="hero" id="home">
-      <aside class="research-notes" aria-label="Findings from applied economics research">
-  <div class="notes-top"><span class="eyebrow">DID YOU KNOW?</span><div class="notes-controls"><button id="note-pause" type="button" aria-pressed="false">Pause</button><button id="note-next" type="button">Next finding</button></div></div>
-  <div id="note-content"><p id="note-text">In northern Nigeria, the gender gap in grade-for-age narrowed by roughly a quarter of a grade in the four states with the longest exposure to the Girls’ Education Project Phase 3. States with shorter exposure showed no comparable pattern.</p><p class="note-source"><span id="note-citation">Adebayo & Oladipupo · Social Sciences & Humanities Open · 2026</span> <a id="note-link" href="https://www.sciencedirect.com/science/article/pii/S2590291126013653?via%3Dihub">Read the paper</a></p></div>
-  <p class="note-meta"><span id="note-topic">Girls’ education & programme duration</span><span id="note-count">1 of 5</span></p>
-</aside>
-      <div class="intro" id="about">
-        <h1>Glory David Adebayo</h1>
-        <h2 class="about-heading">About me</h2>
-        <p class="bio">I am a PhD Candidate in Economics at Florida International University. My research focuses on gender, institutions, and education in developing economies.</p>
-        <p class="bio">I study how laws, public policies, and institutions including marriage and family arrangements shape women’s wellbeing, exposure to gender based violence, educational opportunities, and economic outcomes. I use applied microeconomic methods and causal inference, combining administrative, survey, and spatial data to examine these questions.</p>
-        <div class="buttons"><a class="button primary" href="#research">Explore my research</a><a class="button" href="cv.pdf" download>Download CV</a></div>
-      </div>
 
-      <figure>
-        <img
-          src="portrait.jpeg"
-          alt="Portrait of Glory David Adebayo"
-          width="755"
-          height="1080"
-        >
-        <figcaption><span class="contact-label">Contact me</span><div class="portrait-links"><a class="button" href="mailto:gadeb001@fiu.edu">Email</a><a class="button" href="https://www.linkedin.com/in/glory-adebayo-554238ba/">LinkedIn</a></div></figcaption>
-      </figure>
+    <!-- Hero / About -->
+    <section class="hero band" id="home">
+      <div class="wrap hero-grid">
+        <div class="intro" id="about">
+          <p class="kicker">PhD Candidate in Economics · Florida International University</p>
+          <h1>Glory David Adebayo</h1>
+          <ul class="tags" aria-label="Research fields">
+            <li>Gender</li><li>Institutions</li><li>Education</li><li>Developing economies</li>
+          </ul>
+          <h2 class="about-heading">About me</h2>
+          <p class="bio">I am a PhD Candidate in Economics at Florida International University. My research focuses on gender, institutions, and education in developing economies.</p>
+          <p class="bio">I study how laws, public policies, and institutions including marriage and family arrangements shape women’s wellbeing, exposure to gender based violence, educational opportunities, and economic outcomes. I use applied microeconomic methods and causal inference, combining administrative, survey, and spatial data to examine these questions.</p>
+          <div class="buttons">
+            <a class="button primary" href="#research">Explore my research</a>
+            <a class="button" href="cv.pdf" download>Download CV</a>
+          </div>
+        </div>
+
+        <figure class="portrait">
+          <img src="portrait.jpeg" alt="Portrait of Glory David Adebayo" width="755" height="1080">
+          <figcaption>
+            <span class="contact-label">Contact me</span>
+            <a class="portrait-email" href="mailto:gadeb001@fiu.edu">gadeb001@fiu.edu</a>
+            <span class="portrait-links">
+              <a class="button small" href="mailto:gadeb001@fiu.edu">Email</a>
+              <a class="button small" href="https://www.linkedin.com/in/glory-adebayo-554238ba/">LinkedIn</a>
+              <a class="button small" href="https://github.com/glorydavidadebayo">GitHub</a>
+            </span>
+          </figcaption>
+        </figure>
+      </div>
     </section>
 
-    <section id="research">
-      <div class="sectionhead"><p class="eyebrow">RESEARCH</p><h2>Publications</h2></div>
-      <article class="paper" data-topic="education"><details class="paper-details"><summary><h3>Does programme duration matter? Evidence on the gender gap in girls’ education interventions in northern Nigeria</h3></summary><div class="paper-content">
-<div>
+    <!-- Rotating findings -->
+    <aside class="research-notes band" aria-label="Findings from applied economics research">
+      <div class="wrap">
+        <div class="notes-top">
+          <span class="notes-label">Did you know?</span>
+          <div class="notes-controls">
+            <button id="note-pause" type="button" aria-pressed="false">Pause</button>
+            <button id="note-next" type="button">Next finding</button>
+          </div>
+        </div>
+        <div id="note-content">
+          <p id="note-text">In northern Nigeria, the gender gap in grade-for-age narrowed by roughly a quarter of a grade in the four states with the longest exposure to the Girls’ Education Project Phase 3. States with shorter exposure showed no comparable pattern.</p>
+          <p class="note-source"><span id="note-citation">Adebayo &amp; Oladipupo · Social Sciences &amp; Humanities Open · 2026</span> <a id="note-link" href="https://www.sciencedirect.com/science/article/pii/S2590291126013653?via%3Dihub">Read the paper</a></p>
+        </div>
+        <p class="note-meta"><span id="note-topic">Girls’ education &amp; programme duration</span><span id="note-count">1 of 5</span></p>
+      </div>
+    </aside>
 
-<p class="authors">With Sodiq Oladipupo</p>
-<p class="status">Social Sciences &amp; Humanities Open · 2026</p>
-</div>
-<div class="paper-actions"><a class="paperlink" href="papers/programme-duration-girls-education.pdf" rel="noopener" target="_blank">Read PDF</a><a class="paperlink" href="https://www.sciencedirect.com/science/article/pii/S2590291126013653?via%3Dihub" rel="noopener" target="_blank">Read publication</a></div><div class="abstract"><p class="abstract-label">Abstract</p><div class="abstract-text"><p>Impact evaluations of large-scale education programmes are often built on data collected by the programme itself, making it hard to separate genuine impact from evaluation design. This paper provides evidence from an independent, nationally representative household survey to examine the Girls' Education Project Phase 3 (GEP3), a UNICEF/FCDO programme implemented across six northern Nigerian states between 2012 and 2022. Using four rounds of Nigeria's Multiple Indicator Cluster Survey (2007–2021) and a triple-difference design, we estimate the differential change in girls' schooling outcomes relative to boys, since most of GEP3's components reached both sexes and only a minority targeted girls specifically. We find that the gender gap in grade-for-age narrowed by roughly a quarter of a grade in the four states with the longest cumulative programme exposure, alongside a smaller narrowing in dropout and only marginal evidence of narrowing in attendance among everenrolled children; we find no comparable pattern in states that entered later or received fewer components. The grade-for-age pattern is robust to wild-cluster-bootstrap inference, which accounts for the small number of treated states, to relaxing sample restrictions, and to bounds for selection into enrolment; unweighted estimates are directionally similar, though they rely on conventional clustered standard errors only.</p></div></div></div></details></article>
-      <div class="sectionhead subsection"><h2>Working papers</h2></div>
-<article class="paper" data-topic="education"><details class="paper-details"><summary><h3>Humid Heat and Learning: Evidence from Nigeria</h3></summary><div class="paper-content">
-<div>
+    <!-- Research -->
+    <section class="band" id="research">
+      <div class="wrap">
+        <div class="sectionhead">
+          <h2>Research</h2>
+          <p class="lede">Publications, working papers and projects in progress. Open an abstract to read the summary and see a key figure.</p>
+        </div>
 
-<p class="authors">With Sodiq Oladipupo</p>
-<p class="status">Under Review</p>
-</div>
-<div class="paper-actions"><a class="paperlink" href="papers/humid-heat-and-learning.pdf" rel="noopener" target="_blank">Read PDF</a></div><div class="abstract"><p class="abstract-label">Abstract</p><div class="abstract-text"><p>Does humid heat during the school year erode learning in poor countries? We combine administrative records of 3.3 million candidates who sat Nigeria’s national senior school examination in 2014–2023 with daily weather at their schools. Comparing the same schools across years, we find that humid heat lowers examination scores: a school year with 10 more days on which the wet-bulb temperature reaches 26°C lowers scores by 0.02 standard deviations. Once humid heat is accounted for, among hot days only those at 39°C or above still lower scores. Measured by temperature alone, heat would appear to do about a third of this damage. Because the timetable gives the date and time of every paper, we show that humid heat during the examination itself has no effect. The losses point instead to learning lost during the school year: they are larger during school terms than during holidays and are not concentrated in the growing season. Losses are largest in Mathematics. Humid heat leaves the share of top grades unchanged, but 10 more humid days push one in 80 candidates below the credits in English and Mathematics that university admission typically requires. Private schools, which enrol 40% of candidates, offer their students no better protection than public schools.</p></div></div><figure class="paper-figure"><a aria-label="Enlarge: Examination score effects by wet-bulb temperature bin" href="figures/humid-heat-and-learning.png" rel="noopener" target="_blank"><img alt="Examination score effects by wet-bulb temperature bin" height="723" loading="lazy" src="figures/humid-heat-and-learning.png" width="1191"/></a><figcaption>Figure 6 from the manuscript (PDF page 16). Click the figure to enlarge.</figcaption></figure></div></details></article>
-<article class="paper" data-topic="digital"><details class="paper-details"><summary><h3>Connectivity and the Purpose of Migration: Evidence from 3G in Nigeria</h3></summary><div class="paper-content">
-<div>
+        <h3 class="group-title">Publications</h3>
 
-<p class="status">Working paper</p>
-</div>
-<div class="paper-actions"><a class="paperlink" href="papers/connectivity-and-purpose-of-migration.pdf" rel="noopener" target="_blank">Read PDF</a></div><div class="abstract"><p class="abstract-label">Abstract</p><div class="abstract-text"><p>Mobile broadband now reaches most of Sub-Saharan Africa, but little is known about how it changes where people live. I study the rollout of 3G coverage in Nigeria between 2010 and 2016, linking a national household panel to operator data on coverage at each household’s baseline location. Coverage does not detectably change whether a household has a member living elsewhere in Nigeria. It changes why members leave and where they go. Coverage raises the probability that a household has a migrant member away for education by 2.4 percentage points, 69 percent of the comparison mean, and away for work by 2.2 percentage points, and it increases migration from rural to urban places by 4.5 percentage points. Moves to rural places and moves for marriage do not respond. The results are robust to alternative estimators, comparison groups and sample definitions, and arrivals recorded in the 2018 Demographic and Health Survey show no differential trends in covered areas before 3G arrived.</p></div></div><figure class="paper-figure"><a aria-label="Enlarge: 3G coverage and internal migration by reason and destination" href="figures/connectivity-and-purpose-of-migration.png" rel="noopener" target="_blank"><img alt="3G coverage and internal migration by reason and destination" height="704" loading="lazy" src="figures/connectivity-and-purpose-of-migration.png" width="1191"/></a><figcaption>Figure 3 from the manuscript (PDF page 13). Click the figure to enlarge.</figcaption></figure></div></details></article>
-<article class="paper" data-topic="education"><details class="paper-details"><summary><h3>Lost Graduates: How Violence Keeps Nigerian Adolescents from the School-Leaving Exam</h3></summary><div class="paper-content"><div><p class="status">Working paper · Preliminary draft</p></div><div class="paper-actions"><a class="paperlink" href="papers/lost-graduates.pdf" rel="noopener" target="_blank">Read PDF</a></div><div class="abstract"><p class="abstract-label">Abstract</p><div class="abstract-text"><p>Armed violence often reaches children at the stage of schooling where leaving is easiest and losses are hardest to reverse. I study the spread of severe violence across Nigeria after 2018, when banditry and kidnapping reached hundreds of local government areas for the first time. I link geocoded conflict events to nationally representative household surveys and to administrative examination records for 3.7 million candidates in 22,453 secondary schools. Cohorts of secondary-school age in high-violence areas are 4 to 8 percentage points less likely to complete secondary school than older cohorts from the same areas, relative to the same comparison in less-affected areas, implying about 420,000 fewer completers; older, unexposed cohorts show no change. In the exam records, a first severe episode reduces the number of candidates earning credits in English and Mathematics by 20 percent within three years, and the loss persists only where violence persists. Most of the loss arises before the exam: public schools present fewer candidates and private schools do not absorb them, while pass rates among those who sit fall only slightly. Girls bear a disproportionate share. Their credentials fall twice as much as boys’, and after mass abductions of students, girls’ candidacies fall by 12 percent in schools at least 50 kilometers from the attacked school. Violence destroys credentials mainly by keeping students, above all girls, from the exam.</p></div></div><figure class="paper-figure"><a aria-label="Enlarge: Exam candidates and credentials around a first severe episode of violence" href="figures/lost-graduates.png" rel="noopener" target="_blank"><img alt="Exam candidates and credentials around a first severe episode of violence" height="704" loading="lazy" src="figures/lost-graduates.png" width="1191"/></a><figcaption>Figure 4 from the manuscript (PDF page 19). Click the figure to enlarge.</figcaption></figure></div></details></article>
-<article class="paper" data-topic="macro"><details class="paper-details"><summary><h3>U.S. Trade Policy and Partner Industrial Production</h3></summary><div class="paper-content">
-<div>
+        <article class="paper">
+          <h4>Does programme duration matter? Evidence on the gender gap in girls’ education interventions in northern Nigeria</h4>
+          <p class="authors">With Sodiq Oladipupo</p>
+          <p class="meta"><span class="status pub">Published</span><em>Social Sciences &amp; Humanities Open</em> · 2026</p>
+          <p class="paper-actions"><a class="paperlink" href="papers/programme-duration-girls-education.pdf" rel="noopener" target="_blank">PDF</a><a class="paperlink" href="https://www.sciencedirect.com/science/article/pii/S2590291126013653?via%3Dihub" rel="noopener" target="_blank">Publication</a></p>
+          <details class="abstract">
+            <summary>Abstract</summary>
+            <div class="abstract-body">
+              <p>Impact evaluations of large-scale education programmes are often built on data collected by the programme itself, making it hard to separate genuine impact from evaluation design. This paper provides evidence from an independent, nationally representative household survey to examine the Girls' Education Project Phase 3 (GEP3), a UNICEF/FCDO programme implemented across six northern Nigerian states between 2012 and 2022. Using four rounds of Nigeria's Multiple Indicator Cluster Survey (2007–2021) and a triple-difference design, we estimate the differential change in girls' schooling outcomes relative to boys, since most of GEP3's components reached both sexes and only a minority targeted girls specifically. We find that the gender gap in grade-for-age narrowed by roughly a quarter of a grade in the four states with the longest cumulative programme exposure, alongside a smaller narrowing in dropout and only marginal evidence of narrowing in attendance among everenrolled children; we find no comparable pattern in states that entered later or received fewer components. The grade-for-age pattern is robust to wild-cluster-bootstrap inference, which accounts for the small number of treated states, to relaxing sample restrictions, and to bounds for selection into enrolment; unweighted estimates are directionally similar, though they rely on conventional clustered standard errors only.</p>
+            </div>
+          </details>
+        </article>
 
-<p class="authors">
-            With Akeem K. Carter, Antonica Clarke, Sufia Mohsin,
-            Angie Orjuela-Ortiz, Omar David Vanegas-Virgüéz,
-            Hakan Yilmazkuday, and Emoy Young
-          </p>
-<p class="status">Working paper</p>
-</div>
-<div class="paper-actions"><a class="paperlink" href="papers/us-trade-policy.pdf" rel="noopener" target="_blank">Read PDF</a><a class="paperlink" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6365938" rel="noopener" target="_blank">Read on SSRN</a></div><div class="abstract"><p class="abstract-label">Abstract</p><div class="abstract-text"><p>This paper investigates the dynamic transmission of bilateral United States tariff shocks to the industrial production in 83 of its trading partners across varying time horizons. Utilizing a comprehensive monthly panel dataset spanning from January 1989 to October 2025, the study implements a panel local projection strategy alongside a bias-correcting split-panel jackknife estimator to mitigate incidental parameter bias and capture complex, non-linear trade policy effects. The empirical results reveal that aggregate industrial production drops by 1.7% by the thirty-month horizon following a 1 percentage point increase in U.S. tariffs. A detailed sectoral decomposition documents significant sectoral divergence: capital formation in the construction sector of free trade agreement partners collapses significantly, whereas their manufacturing sector demonstrates substantial stickiness and long-term expansion. The analysis identifies a pronounced boom-bust cycle of spatial trade diversion in long-distance trading partners and severe upstream mining contractions in financially constrained economies lacking access to external credit. Considering differences between development levels yields highly different trajectories: advanced economies experience delayed aggregate contractions despite short-term manufacturing resilience, whereas emerging markets suffer immediate upstream damage. These findings challenge homogeneous macroeconomic policy responses, suggesting that policymakers must deploy precise, regimedependent strategies to protect domestic capital formation and manage the structural vulnerabilities exposed by prolonged trade uncertainty.</p></div></div><figure class="paper-figure"><a aria-label="Enlarge: Industrial production responses to U.S. tariffs" href="figures/us-trade-policy.png" rel="noopener" target="_blank"><img alt="Industrial production responses to U.S. tariffs" height="1350" loading="lazy" src="figures/us-trade-policy.png" width="1191"/></a><figcaption>Figure A1 from the manuscript (PDF page 55). Click the figure to enlarge.</figcaption></figure></div></details></article>
-<article class="paper" data-topic="macro"><details class="paper-details"><summary><h3>Global Shocks and Domestic Inflation</h3></summary><div class="paper-content">
-<div>
+        <h3 class="group-title">Working papers</h3>
 
-<p class="authors">
-            With Antonica Clarke, Jose Daniel Garcia-Castillo,
-            Alejandra Garcia-Velasquez, Damodar Gautam, Sufia Mohsin,
-            Dayana Ojeda-Montero, Angie Orjuela-Ortiz, Javier Prado,
-            Thomas Ragone, and Hakan Yilmazkuday
-          </p>
-<p class="status">Working paper</p>
-</div>
-<div class="paper-actions"><a class="paperlink" href="papers/global-shocks-domestic-inflation.pdf" rel="noopener" target="_blank">Read PDF</a><a class="paperlink" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6583039" rel="noopener" target="_blank">Read on SSRN</a></div><div class="abstract"><p class="abstract-label">Abstract</p><div class="abstract-text"><p>The recent synchronization of inflation across economies has highlighted the vulnerability of domestic price levels to external shocks. This paper investigates the impact of a broad set of global and domestic macroeconomic shocks on domestic inflation across 44 countries and the Euro Area using monthly data from 2004 to 2025. By estimating country-specific Bayesian structural vector autoregression models, we incorporate novel measures of sustainability, energy transportation, and trade policy uncertainty alongside standard indices of global economic activity, oil prices, geopolitical risk, and supply chain pressures. The empirical results indicate that global factors largely dominate domestic drivers of inflation variation, with global oil prices alone explaining over 21 percent of inflation volatility in the median economy after one year. While positive shocks to global demand, supply chain pressures, and uncertainty indices consistently increase domestic inflation, expansions in domestic industrial production act as a disinflationary force. We document substantial cross-country heterogeneity, revealing that advanced economies and energy-import-dependent nations are significantly more exposed to global shocks. Finally, we show that strong central bank independence and flexible exchange rate regimes enhance an economy’s capacity to absorb external cost shocks and stabilize domestic prices.</p></div></div><figure class="paper-figure"><a aria-label="Enlarge: Domestic inflation responses to global and domestic shocks" href="figures/global-shocks-domestic-inflation.png" rel="noopener" target="_blank"><img alt="Domestic inflation responses to global and domestic shocks" height="1502" loading="lazy" src="figures/global-shocks-domestic-inflation.png" width="1191"/></a><figcaption>Figure 1 from the manuscript (PDF page 41). Click the figure to enlarge.</figcaption></figure></div></details></article>
-      <details class="progress" open>
-        <summary>Work in progress <span>Show or hide projects</span></summary>
-        <ul>
-          <li><h3>Violence or Authority? Family Law and the Cost of Motherhood</h3></li>
+        <article class="paper">
+          <h4>Humid Heat and Learning: Evidence from Nigeria</h4>
+          <p class="authors">With Sodiq Oladipupo</p>
+          <p class="meta"><span class="status review">Under review</span></p>
+          <p class="paper-actions"><a class="paperlink" href="papers/humid-heat-and-learning.pdf" rel="noopener" target="_blank">PDF</a></p>
+          <details class="abstract">
+            <summary>Abstract &amp; figure</summary>
+            <div class="abstract-body">
+              <p>Does humid heat during the school year erode learning in poor countries? We combine administrative records of 3.3 million candidates who sat Nigeria’s national senior school examination in 2014–2023 with daily weather at their schools. Comparing the same schools across years, we find that humid heat lowers examination scores: a school year with 10 more days on which the wet-bulb temperature reaches 26°C lowers scores by 0.02 standard deviations. Once humid heat is accounted for, among hot days only those at 39°C or above still lower scores. Measured by temperature alone, heat would appear to do about a third of this damage. Because the timetable gives the date and time of every paper, we show that humid heat during the examination itself has no effect. The losses point instead to learning lost during the school year: they are larger during school terms than during holidays and are not concentrated in the growing season. Losses are largest in Mathematics. Humid heat leaves the share of top grades unchanged, but 10 more humid days push one in 80 candidates below the credits in English and Mathematics that university admission typically requires. Private schools, which enrol 40% of candidates, offer their students no better protection than public schools.</p>
+              <figure class="paper-figure"><a aria-label="Enlarge: Examination score effects by wet-bulb temperature bin" href="figures/humid-heat-and-learning.png" rel="noopener" target="_blank"><img alt="Examination score effects by wet-bulb temperature bin" height="723" loading="lazy" src="figures/humid-heat-and-learning.png" width="1191"></a><figcaption>Figure 6 from the manuscript (PDF page 16). Click the figure to enlarge.</figcaption></figure>
+            </div>
+          </details>
+        </article>
 
+        <article class="paper">
+          <h4>Connectivity and the Purpose of Migration: Evidence from 3G in Nigeria</h4>
+          <p class="meta"><span class="status">Working paper</span></p>
+          <p class="paper-actions"><a class="paperlink" href="papers/connectivity-and-purpose-of-migration.pdf" rel="noopener" target="_blank">PDF</a></p>
+          <details class="abstract">
+            <summary>Abstract &amp; figure</summary>
+            <div class="abstract-body">
+              <p>Mobile broadband now reaches most of Sub-Saharan Africa, but little is known about how it changes where people live. I study the rollout of 3G coverage in Nigeria between 2010 and 2016, linking a national household panel to operator data on coverage at each household’s baseline location. Coverage does not detectably change whether a household has a member living elsewhere in Nigeria. It changes why members leave and where they go. Coverage raises the probability that a household has a migrant member away for education by 2.4 percentage points, 69 percent of the comparison mean, and away for work by 2.2 percentage points, and it increases migration from rural to urban places by 4.5 percentage points. Moves to rural places and moves for marriage do not respond. The results are robust to alternative estimators, comparison groups and sample definitions, and arrivals recorded in the 2018 Demographic and Health Survey show no differential trends in covered areas before 3G arrived.</p>
+              <figure class="paper-figure"><a aria-label="Enlarge: 3G coverage and internal migration by reason and destination" href="figures/connectivity-and-purpose-of-migration.png" rel="noopener" target="_blank"><img alt="3G coverage and internal migration by reason and destination" height="704" loading="lazy" src="figures/connectivity-and-purpose-of-migration.png" width="1191"></a><figcaption>Figure 3 from the manuscript (PDF page 13). Click the figure to enlarge.</figcaption></figure>
+            </div>
+          </details>
+        </article>
 
+        <article class="paper">
+          <h4>Lost Graduates: How Violence Keeps Nigerian Adolescents from the School-Leaving Exam</h4>
+          <p class="meta"><span class="status">Working paper</span>Preliminary draft</p>
+          <p class="paper-actions"><a class="paperlink" href="papers/lost-graduates.pdf" rel="noopener" target="_blank">PDF</a></p>
+          <details class="abstract">
+            <summary>Abstract &amp; figure</summary>
+            <div class="abstract-body">
+              <p>Armed violence often reaches children at the stage of schooling where leaving is easiest and losses are hardest to reverse. I study the spread of severe violence across Nigeria after 2018, when banditry and kidnapping reached hundreds of local government areas for the first time. I link geocoded conflict events to nationally representative household surveys and to administrative examination records for 3.7 million candidates in 22,453 secondary schools. Cohorts of secondary-school age in high-violence areas are 4 to 8 percentage points less likely to complete secondary school than older cohorts from the same areas, relative to the same comparison in less-affected areas, implying about 420,000 fewer completers; older, unexposed cohorts show no change. In the exam records, a first severe episode reduces the number of candidates earning credits in English and Mathematics by 20 percent within three years, and the loss persists only where violence persists. Most of the loss arises before the exam: public schools present fewer candidates and private schools do not absorb them, while pass rates among those who sit fall only slightly. Girls bear a disproportionate share. Their credentials fall twice as much as boys’, and after mass abductions of students, girls’ candidacies fall by 12 percent in schools at least 50 kilometers from the attacked school. Violence destroys credentials mainly by keeping students, above all girls, from the exam.</p>
+              <figure class="paper-figure"><a aria-label="Enlarge: Exam candidates and credentials around a first severe episode of violence" href="figures/lost-graduates.png" rel="noopener" target="_blank"><img alt="Exam candidates and credentials around a first severe episode of violence" height="704" loading="lazy" src="figures/lost-graduates.png" width="1191"></a><figcaption>Figure 4 from the manuscript (PDF page 19). Click the figure to enlarge.</figcaption></figure>
+            </div>
+          </details>
+        </article>
+
+        <article class="paper">
+          <h4>U.S. Trade Policy and Partner Industrial Production</h4>
+          <p class="authors">With Akeem K. Carter, Antonica Clarke, Sufia Mohsin, Angie Orjuela-Ortiz, Omar David Vanegas-Virgüéz, Hakan Yilmazkuday, and Emoy Young</p>
+          <p class="meta"><span class="status">Working paper</span></p>
+          <p class="paper-actions"><a class="paperlink" href="papers/us-trade-policy.pdf" rel="noopener" target="_blank">PDF</a><a class="paperlink" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6365938" rel="noopener" target="_blank">SSRN</a></p>
+          <details class="abstract">
+            <summary>Abstract &amp; figure</summary>
+            <div class="abstract-body">
+              <p>This paper investigates the dynamic transmission of bilateral United States tariff shocks to the industrial production in 83 of its trading partners across varying time horizons. Utilizing a comprehensive monthly panel dataset spanning from January 1989 to October 2025, the study implements a panel local projection strategy alongside a bias-correcting split-panel jackknife estimator to mitigate incidental parameter bias and capture complex, non-linear trade policy effects. The empirical results reveal that aggregate industrial production drops by 1.7% by the thirty-month horizon following a 1 percentage point increase in U.S. tariffs. A detailed sectoral decomposition documents significant sectoral divergence: capital formation in the construction sector of free trade agreement partners collapses significantly, whereas their manufacturing sector demonstrates substantial stickiness and long-term expansion. The analysis identifies a pronounced boom-bust cycle of spatial trade diversion in long-distance trading partners and severe upstream mining contractions in financially constrained economies lacking access to external credit. Considering differences between development levels yields highly different trajectories: advanced economies experience delayed aggregate contractions despite short-term manufacturing resilience, whereas emerging markets suffer immediate upstream damage. These findings challenge homogeneous macroeconomic policy responses, suggesting that policymakers must deploy precise, regimedependent strategies to protect domestic capital formation and manage the structural vulnerabilities exposed by prolonged trade uncertainty.</p>
+              <figure class="paper-figure"><a aria-label="Enlarge: Industrial production responses to U.S. tariffs" href="figures/us-trade-policy.png" rel="noopener" target="_blank"><img alt="Industrial production responses to U.S. tariffs" height="1350" loading="lazy" src="figures/us-trade-policy.png" width="1191"></a><figcaption>Figure A1 from the manuscript (PDF page 55). Click the figure to enlarge.</figcaption></figure>
+            </div>
+          </details>
+        </article>
+
+        <article class="paper">
+          <h4>Global Shocks and Domestic Inflation</h4>
+          <p class="authors">With Antonica Clarke, Jose Daniel Garcia-Castillo, Alejandra Garcia-Velasquez, Damodar Gautam, Sufia Mohsin, Dayana Ojeda-Montero, Angie Orjuela-Ortiz, Javier Prado, Thomas Ragone, and Hakan Yilmazkuday</p>
+          <p class="meta"><span class="status">Working paper</span></p>
+          <p class="paper-actions"><a class="paperlink" href="papers/global-shocks-domestic-inflation.pdf" rel="noopener" target="_blank">PDF</a><a class="paperlink" href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6583039" rel="noopener" target="_blank">SSRN</a></p>
+          <details class="abstract">
+            <summary>Abstract &amp; figure</summary>
+            <div class="abstract-body">
+              <p>The recent synchronization of inflation across economies has highlighted the vulnerability of domestic price levels to external shocks. This paper investigates the impact of a broad set of global and domestic macroeconomic shocks on domestic inflation across 44 countries and the Euro Area using monthly data from 2004 to 2025. By estimating country-specific Bayesian structural vector autoregression models, we incorporate novel measures of sustainability, energy transportation, and trade policy uncertainty alongside standard indices of global economic activity, oil prices, geopolitical risk, and supply chain pressures. The empirical results indicate that global factors largely dominate domestic drivers of inflation variation, with global oil prices alone explaining over 21 percent of inflation volatility in the median economy after one year. While positive shocks to global demand, supply chain pressures, and uncertainty indices consistently increase domestic inflation, expansions in domestic industrial production act as a disinflationary force. We document substantial cross-country heterogeneity, revealing that advanced economies and energy-import-dependent nations are significantly more exposed to global shocks. Finally, we show that strong central bank independence and flexible exchange rate regimes enhance an economy’s capacity to absorb external cost shocks and stabilize domestic prices.</p>
+              <figure class="paper-figure"><a aria-label="Enlarge: Domestic inflation responses to global and domestic shocks" href="figures/global-shocks-domestic-inflation.png" rel="noopener" target="_blank"><img alt="Domestic inflation responses to global and domestic shocks" height="1502" loading="lazy" src="figures/global-shocks-domestic-inflation.png" width="1191"></a><figcaption>Figure 1 from the manuscript (PDF page 41). Click the figure to enlarge.</figcaption></figure>
+            </div>
+          </details>
+        </article>
+
+        <h3 class="group-title">Work in progress</h3>
+        <ul class="wip">
+          <li><h4>Violence or Authority? Family Law and the Cost of Motherhood</h4></li>
+          <li><h4>Safe to Learn: Legal Protection Against Violence and Educational Outcomes</h4></li>
           <li>
-            <h3>
-              Safe to Learn: Legal Protection Against Violence and Educational Outcomes
-            </h3>
-          </li>
-
-          <li>
-            <h3>
-              Detecting Commission and Account Opening Overcharging in
-              Developing Countries: Evidence Using Citizen Scientists
-              in Bangladesh and Uganda
-            </h3>
-            <p>
-              With Vardaan Chawla, Tomoki Fujii, Arpita Khanna,
-              and Abu S. Shonchoy
-            </p>
+            <h4>Detecting Commission and Account Opening Overcharging in Developing Countries: Evidence Using Citizen Scientists in Bangladesh and Uganda</h4>
+            <p>With Vardaan Chawla, Tomoki Fujii, Arpita Khanna, and Abu S. Shonchoy</p>
           </li>
         </ul>
-      </details>
-    </section>
-
-    <section class="supporting teaching" id="teaching" aria-labelledby="teaching-title">
-      <h2 id="teaching-title">Teaching</h2>
-      <div class="teaching-group">
-        <h3>Instructor</h3>
-        <div class="teaching-term"><h4>Spring 2027</h4>
-          <ul class="teaching-courses"><li>Principles of Macroeconomics (ECO2013)</li></ul>
-        </div>
-      </div>
-      <div class="teaching-group">
-        <h3>Teaching Assistant</h3>
-        <div class="teaching-term"><h4>Fall 2026</h4>
-          <ul class="teaching-courses"><li>Intermediate Microeconomics (ECO3101)</li><li>Industrial Organization (ECP4403)</li></ul>
-        </div>
-        <div class="teaching-term"><h4>Spring 2026</h4>
-          <ul class="teaching-courses"><li>Principles of Microeconomics (ECO2023)</li></ul>
-        </div>
-        <div class="teaching-term"><h4>Spring 2025</h4>
-          <ul class="teaching-courses"><li>Introduction to Economic Development (ECS2013)</li><li>Women and the Economy (ECP3555)</li></ul>
-        </div>
       </div>
     </section>
 
-    <section class="twocol supporting" id="education">
-      <div>
-        <p class="eyebrow">ACADEMIC BACKGROUND</p>
-        <h2>Education</h2>
-
-        <div class="entry">
-          <span>EXPECTED 2029</span>
-          <h3>PhD in Economics</h3>
-          <p>Florida International University</p>
-        </div>
-
-        <div class="entry">
-          <span>EXPECTED 2027</span>
-          <h3>Master of Arts</h3>
-          <p>Florida International University</p>
-        </div>
-
-        <div class="entry">
-          <span>2019</span>
-          <h3>B.Sc. Economics</h3>
-          <p>University of Ilorin, Nigeria</p>
-        </div>
-      </div>
-
-      <div>
-        <p class="eyebrow">METHODS &amp; TOOLS</p>
-        <h2>Research toolkit</h2>
-
-        <div class="entry">
-          <h3>Econometric methods</h3>
-          <p>
-            Causal inference, difference-in-differences, instrumental
-            variables, and panel data methods.
-          </p>
-        </div>
-
-        <div class="entry">
-          <h3>Programming &amp; software</h3>
-          <p>Stata · Python · R · LaTeX</p>
-        </div>
-
-        <div class="entry">
-          <h3>Data</h3>
-          <p>Large-scale survey data and administrative data.</p>
-        </div>
-
-        <div class="entry">
-          <h3 id="recognition">Selected recognition</h3>
-          <p>SGA FIU Scholarship</p>
-          <p>Leadership Award · 2026<br><span class="muted">Department of Economics Annual Luncheon</span></p>
-          <p>Certificate of Excellence, AGSA, FIU · March 2026</p>
-          <p>B&amp;N Book Scholarship, FIU · Fall 2025</p>
+    <!-- Teaching -->
+    <section class="band tint" id="teaching" aria-labelledby="teaching-title">
+      <div class="wrap">
+        <div class="sectionhead"><h2 id="teaching-title">Teaching</h2></div>
+        <div class="teach-grid">
+          <div class="card">
+            <h3>Instructor</h3>
+            <dl class="terms">
+              <dt>Spring 2027</dt>
+              <dd>Principles of Macroeconomics <span class="code">ECO2013</span></dd>
+            </dl>
+          </div>
+          <div class="card">
+            <h3>Teaching Assistant</h3>
+            <dl class="terms">
+              <dt>Fall 2026</dt>
+              <dd>Intermediate Microeconomics <span class="code">ECO3101</span></dd>
+              <dd>Industrial Organization <span class="code">ECP4403</span></dd>
+              <dt>Spring 2026</dt>
+              <dd>Principles of Microeconomics <span class="code">ECO2023</span></dd>
+              <dt>Spring 2025</dt>
+              <dd>Introduction to Economic Development <span class="code">ECS2013</span></dd>
+              <dd>Women and the Economy <span class="code">ECP3555</span></dd>
+            </dl>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="supporting" id="service">
-      <div class="sectionhead">
+    <!-- Education & toolkit -->
+    <section class="band" id="education">
+      <div class="wrap">
+        <div class="cols">
+          <div>
+            <h2>Education</h2>
+            <ol class="timeline">
+              <li><span class="when">Expected 2029</span><h3>PhD in Economics</h3><p>Florida International University</p></li>
+              <li><span class="when">Expected 2027</span><h3>Master of Arts</h3><p>Florida International University</p></li>
+              <li><span class="when">2019</span><h3>B.Sc. Economics</h3><p>University of Ilorin, Nigeria</p></li>
+            </ol>
+          </div>
+          <div>
+            <h2>Research toolkit</h2>
+            <div class="entry">
+              <h3>Econometric methods</h3>
+              <p>Causal inference, difference-in-differences, instrumental variables, and panel data methods.</p>
+            </div>
+            <div class="entry">
+              <h3>Programming &amp; software</h3>
+              <ul class="tags plain-tags" aria-label="Software"><li>Stata</li><li>Python</li><li>R</li><li>LaTeX</li></ul>
+            </div>
+            <div class="entry">
+              <h3>Data</h3>
+              <p>Large-scale survey data and administrative data.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Recognition, leadership & service -->
+    <section class="band tint" id="service">
+      <div class="wrap">
+        <div class="sectionhead"><h2>Recognition, leadership &amp; service</h2></div>
+        <div class="three">
+          <div class="card" id="recognition">
+            <h3>Selected recognition</h3>
+            <ul class="plain">
+              <li><strong>SGA FIU Scholarship</strong></li>
+              <li><strong>Leadership Award</strong> · 2026<br><span class="muted">Department of Economics Annual Luncheon</span></li>
+              <li><strong>Certificate of Excellence</strong>, AGSA, FIU<br><span class="muted">March 2026</span></li>
+              <li><strong>B&amp;N Book Scholarship</strong>, FIU<br><span class="muted">Fall 2025</span></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Leadership</h3>
+            <ul class="plain">
+              <li><strong>Graduate Peer Mentor</strong><br>University Graduate School, FIU<br><span class="muted">Fall 2026–Spring 2027</span></li>
+              <li><strong>President</strong><br>Economics Graduate Student Association, FIU<br><span class="muted">2026–2027</span></li>
+              <li><strong>Public Relations Officer</strong><br>African Graduate Student Association, FIU</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h3>Referee &amp; review service</h3>
+            <ul class="plain">
+              <li>Energy Research &amp; Social Science</li>
+              <li>Environmental and Ecological Statistics</li>
+              <li>Journal of Sustainable Development</li>
+              <li>Abstract reviewer, URFIU Conference, FIU</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="contact band" id="contact">
+      <div class="wrap contact-grid">
         <div>
-          <p class="eyebrow">ACADEMIC COMMUNITY</p>
-          <h2>Leadership &amp; service</h2>
+          <h2>Contact</h2>
+          <p>Department of Economics<br>Florida International University · Miami, Florida</p>
         </div>
-      </div>
-
-      <div class="servicegrid">
         <div>
-          <h3>Leadership</h3>
-          <ul class="plain">
-            <li>
-              <strong>Graduate Peer Mentor</strong><br>
-              University Graduate School, FIU<br>
-              <span class="muted">Fall 2026–Spring 2027</span>
-            </li>
-
-            <li>
-              <strong>President</strong><br>
-              Economics Graduate Student Association, FIU<br>
-              <span class="muted">2026–2027</span>
-            </li>
-
-            <li>
-              <strong>Public Relations Officer</strong><br>
-              African Graduate Student Association, FIU
-            </li>
-          </ul>
+          <a class="email" href="mailto:gadeb001@fiu.edu">gadeb001@fiu.edu</a>
+          <div class="contactlinks">
+            <a href="cv.pdf">Curriculum vitae</a>
+            <a href="https://github.com/glorydavidadebayo">GitHub</a>
+            <a href="https://www.linkedin.com/in/glory-adebayo-554238ba/">LinkedIn</a>
+          </div>
         </div>
-
-        <div>
-          <h3>Referee &amp; review service</h3>
-          <ul class="plain">
-            <li>Energy Research &amp; Social Science</li>
-            <li>Environmental and Ecological Statistics</li>
-            <li>Journal of Sustainable Development</li>
-            <li>Abstract reviewer, URFIU Conference, FIU</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact supporting" id="contact">
-      <p class="eyebrow">GET IN TOUCH</p>
-      <h2>Contact</h2>
-
-      <p>
-        Department of Economics<br>
-        Florida International University · Miami, Florida
-      </p>
-
-      <a class="email" href="mailto:gadeb001@fiu.edu">
-        gadeb001@fiu.edu
-      </a>
-
-      <div class="contactlinks">
-        <a href="cv.pdf">Curriculum vitae</a>
-        <a href="https://github.com/glorydavidadebayo">GitHub</a>
-        <a href="https://www.linkedin.com/in/glory-adebayo-554238ba/">LinkedIn</a>
       </div>
     </section>
   </main>
 
-  <footer>
-    <p>© 2026 Glory David Adebayo</p>
-    <a href="#home">Back to top</a>
+  <footer class="site">
+    <div class="wrap foot">
+      <p>© 2026 Glory David Adebayo</p>
+      <a href="#home">Back to top</a>
+    </div>
   </footer>
-  
+
   <script src="script.js" defer></script>
-  <script data-goatcounter="https://gloryadebayo.goatcounter.com/count"
-          async src="https://gc.zgo.at/count.js"></script>
+  <script data-goatcounter="https://gloryadebayo.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </body>
 </html>
