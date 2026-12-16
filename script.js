@@ -1,5 +1,15 @@
 (() => {
   'use strict';
+  const nav = document.querySelector('header.site nav');
+  const btn = nav && nav.querySelector('.menu-btn');
+  if (!btn) return;
+  const set = (open) => { nav.classList.toggle('open', open); btn.setAttribute('aria-expanded', String(open)); btn.textContent = open ? 'Close' : 'Menu'; };
+  btn.addEventListener('click', () => set(!nav.classList.contains('open')));
+  nav.querySelectorAll('.navlinks a').forEach((a) => a.addEventListener('click', () => set(false)));
+  document.addEventListener('keydown', (e) => { if (e.key === 'Escape') set(false); });
+})();
+(() => {
+  'use strict';
   const findings = [
   {
     "text": "In northern Nigeria, the gender gap in grade-for-age narrowed by roughly a quarter of a grade in the four states with the longest exposure to the Girls’ Education Project Phase 3. States with shorter exposure showed no comparable pattern.",

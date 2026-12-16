@@ -184,17 +184,70 @@ footer.site{background:var(--ink);color:rgba(255,255,255,.65);border-top:1px sol
   .paper-actions{grid-column:1;grid-row:auto;justify-content:flex-start;margin-top:14px}
   html{scroll-padding-top:120px}
 }
+.menu-btn{display:none}
 @media(max-width:600px){
   body{font-size:16px}
+  html{scroll-padding-top:72px}
+  /* Compact header with a menu button */
+  nav{padding:10px 18px;flex-wrap:nowrap;position:relative}
+  .brand{font-size:1.08rem}
   .brand span{display:none}
-  nav{gap:8px}
-  .navlinks{gap:4px 14px;width:100%}
-  .navlinks a{font-size:.88rem}
-  .navlinks .navcv{padding:5px 14px;margin-left:auto}
+  .menu-btn{display:inline-flex;align-items:center;min-height:40px;padding:0 16px;border:1px solid #cfcac4;border-radius:999px;background:#fff;color:var(--ink);font:500 .9rem var(--sans);cursor:pointer}
+  .navlinks{display:none;position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);box-shadow:0 16px 30px -18px rgba(20,17,15,.35);flex-direction:column;align-items:stretch;gap:0;padding:6px 18px 16px}
+  nav.open .navlinks{display:flex}
+  .navlinks a{font-size:1rem;padding:13px 0;border-bottom:1px solid var(--line)}
+  .navlinks .navcv{margin-top:12px;text-align:center;justify-content:center;padding:11px 18px;border-bottom:0}
+
+  .band{padding:44px 18px}
+  .hero{padding-top:28px}
+  .hero-grid{gap:26px}
+  /* Portrait becomes a compact contact card */
+  .portrait{grid-template-columns:96px minmax(0,1fr);gap:4px 16px;align-items:center}
+  .portrait img{width:96px;height:96px;aspect-ratio:1;border-radius:50%;object-position:center 20%;box-shadow:none;grid-row:1}
+  .portrait figcaption{display:contents}
+  .contact-label{display:none}
+  .portrait-email{grid-column:2;grid-row:1;font-size:.95rem;align-self:center}
+  .portrait-links{grid-column:1/-1;grid-row:2;margin-top:14px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+  .portrait-links .button{justify-content:center;min-height:42px;padding:0 8px}
+  .kicker{font-size:.88rem;margin-bottom:10px}
+  h1{font-size:2.45rem}
+  .tags{margin-top:16px;gap:6px}
+  .tags li{font-size:.8rem;padding:4px 11px}
+  .about-heading{margin-top:28px;font-size:1.3rem}
+  .bio{font-size:1rem}
+  .buttons{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;margin-top:26px}
+  .buttons .button{justify-content:center;padding:0 12px}
+
+  #note-content{min-height:220px}
+  #note-text{font-size:1.2rem}
+  .notes-controls button{min-height:36px;padding:0 13px;font-size:.8rem}
+  .note-meta{font-size:.8rem}
+
+  h2{font-size:1.95rem}
+  .group-title{margin-top:36px}
+  .paper{padding:22px 0}
+  .paper h4{font-size:1.18rem}
+  .venue{flex-basis:100%}
+  .paper-actions{margin-top:12px}
+  .abstract{margin-top:6px}
+  .abstract-body{padding-top:8px;gap:18px}
+  .abstract-body>p{text-align:left;font-size:.95rem}
+  .paper-figure{padding:6px}
+  .wip{gap:10px}
+  .wip li{padding:16px 18px}
+
   .three{grid-template-columns:minmax(0,1fr)}
-  .portrait{grid-template-columns:120px minmax(0,1fr)}
-  .abstract-body>p{text-align:left}
-  #note-content{min-height:210px}
+  .card{padding:20px 18px}
+  .card>h3{font-size:1.2rem;padding-bottom:10px}
+  /* Teaching: term above its courses */
+  .terms{display:block}
+  .terms dt{padding-top:16px;margin-top:4px}
+  .terms dt:first-child{padding-top:10px}
+  .terms dd{padding-top:4px}
+  .code{margin-left:4px}
+  .timeline h3,.entry h3{font-size:1.15rem}
+  .email{font-size:1.45rem}
+  footer.site{padding:18px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
 @media print{
